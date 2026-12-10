@@ -6,6 +6,8 @@
 
 需要 Java 21+ 和 Maven：
 
+Windows 可双击 `start.bat` 启动开发版，或双击 `deploy.bat` 运行测试、打包并启动 jar。
+
 ```powershell
 mvn spring-boot:run
 ```
